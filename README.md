@@ -1,4 +1,4 @@
-High-Energy Particle Collision and Detection System
+## High-Energy Particle Collision and Detection System
 
 An interactive computational physics application for modelling high-energy particle events, charged-particle trajectories, detector measurements and track reconstruction.
 
