@@ -1,34 +1,44 @@
-## High-Energy Particle Collision and Detection System
+High-Energy Particle Collision and Detection System
 
-An interactive computational physics application for modelling high-energy particle events, charged-particle trajectories, detector measurements and track reconstruction.
+A computational framework for particle tracking, detector response and collision event reconstruction.
 
 Overview
 
-This project explores fundamental concepts in experimental particle physics through a simplified computational model of a cylindrical particle detector.
+This project implements a simplified computational model of high-energy particle detection, exploring the propagation of charged particles through magnetic fields, detector measurements and numerical track reconstruction.
 
-It generates synthetic particle events, propagates charged particles through a uniform magnetic field, simulates detector measurements and reconstructs particle trajectories to estimate their transverse momenta.
+Synthetic particle events are generated and propagated through a simplified cylindrical detector geometry. Simulated detector measurements are subsequently used to reconstruct particle trajectories and estimate transverse momentum and pseudorapidity.
 
-The application provides an interactive environment for exploring the relationship between particle properties, magnetic fields and detector responses.
+The application combines fundamental particle physics with numerical computation, scientific visualization and interactive data analysis.
 
-Key Features
+Features
 
 * Synthetic particle collision event generation.
 * Charged-particle propagation in uniform magnetic fields.
-* Cylindrical detector geometry and simulated detector hits.
-* Circular trajectory fitting using least-squares methods.
-* Transverse momentum estimation from track curvature.
+* Three-dimensional helical particle trajectories.
+* Cylindrical detector geometry.
+* Simulated detector measurements with configurable spatial resolution.
+* Numerical circular track reconstruction.
+* Transverse momentum estimation.
+* Pseudorapidity reconstruction.
 * Particle charge identification.
-* Interactive 2D event visualization.
-* Reconstruction accuracy analysis.
-* CSV export of particle reconstruction results.
+* Interactive 2D and 3D detector event displays.
+* Reconstruction efficiency and accuracy analysis.
+* Momentum comparison and error distributions.
+* CSV export of reconstruction results.
 
-Physics and Numerical Methods
+Event Visualization
 
-The implementation incorporates several fundamental relationships from experimental particle physics.
+Two-Dimensional Detector Event Display
 
-1. Charged-particle motion
+Three-Dimensional Detector Event Display
 
-Charged particles moving perpendicular to a uniform magnetic field undergo circular motion in the transverse plane.
+Momentum Reconstruction
+
+Physical Framework
+
+Charged-Particle Motion
+
+In a uniform magnetic field, a charged particle undergoes circular motion in the transverse plane.
 
 The transverse radius of curvature is related to momentum by:
 
@@ -38,40 +48,51 @@ R = \frac{p_T}{0.299792458|q|B}
 
 where:
 
-* (R) is the radius of curvature in metres.
-* (p_T) is transverse momentum in GeV/c.
-* (q) is charge in units of elementary charge.
-* (B) is magnetic field strength in Tesla.
+* (R) represents the radius of curvature in metres.
+* (p_T) represents transverse momentum in GeV/c.
+* (q) represents electric charge in elementary charge units.
+* (B) represents magnetic field strength in Tesla.
 
-2. Particle trajectory reconstruction
+The longitudinal component of the trajectory is determined by the particle pseudorapidity.
 
-Detector measurements are fitted to a circular trajectory using algebraic least squares.
+Track Reconstruction
 
-3. Momentum estimation
+Detector measurements are fitted to circular trajectories using nonlinear least-squares optimization.
 
-The reconstructed curvature is used to estimate transverse momentum.
+The reconstructed curvature provides an estimate of transverse momentum.
 
-4. Reconstruction accuracy
+The longitudinal displacement of detector measurements is used to estimate pseudorapidity.
 
-Reconstructed values are compared against generated particle properties using relative error measurements.
+Performance Evaluation
+
+Reconstructed particle properties are compared against their generated values.
+
+Evaluation metrics include:
+
+* Track reconstruction efficiency.
+* Relative transverse momentum error.
+* Charge identification accuracy.
+* Track fitting residuals.
 
 Technology Stack
 
-* Python
-* NumPy
-* Pandas
-* Matplotlib
-* Streamlit
-* SciPy
-* Pytest
+Technology	Application
+Python	Core implementation
+NumPy	Numerical computation
+SciPy	Nonlinear optimization
+Pandas	Data analysis
+Matplotlib	Scientific plotting
+Plotly	Interactive 3D visualization
+Streamlit	Interactive application
+Pytest	Automated testing
 
 Installation
 
 Clone the repository:
 
-git clone https://github.com/YOUR-USERNAME/particle-physics-event-display.git
+git clone https://github.com/DurodolaDaniel/particle-physics-event-display.git
 
-Navigate into the project directory:
+Enter the project directory:
 
 cd particle-physics-event-display
 
@@ -79,7 +100,7 @@ Create a virtual environment:
 
 python -m venv venv
 
-Activate it:
+Activate the environment.
 
 Windows:
 
@@ -95,46 +116,48 @@ pip install -r requirements.txt
 
 Running the Application
 
-Launch the interactive application:
+Launch the application:
 
 streamlit run app.py
 
-Open the local address displayed in your terminal.
+The application will display a local address in your terminal.
 
-Configure the particle multiplicity, magnetic field strength and random seed to generate collision events and explore detector responses.
+Open that address in your browser.
+
+Configure the magnetic field, particle multiplicity and detector resolution to generate and investigate particle events.
 
 Testing
 
-Run the automated test suite:
+Execute the automated test suite:
 
 pytest -v
 
-Scientific Scope and Limitations
+Scientific Assumptions and Limitations
 
-This project implements a simplified detector-level model intended for computational physics exploration.
+This implementation is a simplified detector-level computational model.
 
-The particle events are generated using illustrative random distributions rather than a complete physical collision generator.
+Particle events are generated from illustrative random distributions rather than a complete physical collision generator.
 
-The detector geometry is simplified, and particle propagation assumes a uniform magnetic field with negligible material interactions and energy loss.
+Particle propagation assumes a uniform magnetic field, negligible material interactions and no energy loss.
 
-The reconstruction procedure uses circular least-squares fitting in the transverse plane.
+The detector geometry is idealized, and detector measurements are represented by Gaussian spatial uncertainties.
 
-The model does not implement realistic detector digitization, calorimeter shower development, particle decay chains, or the full complexity of experimental particle identification.
+Charged-particle trajectories are reconstructed using circular fitting in the transverse plane, with longitudinal measurements used to estimate pseudorapidity.
 
-These limitations are important when interpreting the simulated results.
+The implementation does not reproduce the complete physics of an experimental detector, including realistic particle decays, electromagnetic showers, hadronic interactions, detector digitization or full detector reconstruction algorithms.
 
 Future Development
 
 Potential extensions include:
 
-* Three-dimensional detector event displays.
-* Helical track reconstruction.
-* Detector measurement uncertainty studies.
-* More advanced track-fitting algorithms.
-* Particle identification using simulated detector responses.
-* Energy deposition modelling.
-* Event data import and analysis.
-* Comparisons with established particle physics simulation frameworks.
+* Advanced helical track reconstruction.
+* Improved treatment of measurement uncertainties.
+* Kalman filtering for particle tracking.
+* Detector material interactions and energy loss.
+* Particle decay and secondary vertex reconstruction.
+* Calorimeter response modelling.
+* Particle identification algorithms.
+* Integration with established particle physics simulation frameworks.
 
 Author
 
@@ -144,4 +167,4 @@ Physics Undergraduate | Computational Physics | Scientific Computing
 
 License
 
-This project is distributed under the MIT License.
+Distributed under the MIT License.
