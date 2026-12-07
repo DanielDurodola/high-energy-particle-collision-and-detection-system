@@ -1,8 +1,8 @@
-High-Energy Particle Collision and Detection System
+## High-Energy Particle Collision and Detection System
 
 A computational framework for particle tracking, detector response and collision event reconstruction.
 
-Overview
+# Overview
 
 This project implements a simplified computational model of high-energy particle detection, exploring the propagation of charged particles through magnetic fields, detector measurements and numerical track reconstruction.
 
@@ -10,7 +10,7 @@ Synthetic particle events are generated and propagated through a simplified cyli
 
 The application combines fundamental particle physics with numerical computation, scientific visualization and interactive data analysis.
 
-Features
+# Features
 
 * Synthetic particle collision event generation.
 * Charged-particle propagation in uniform magnetic fields.
@@ -26,7 +26,7 @@ Features
 * Momentum comparison and error distributions.
 * CSV export of reconstruction results.
 
-Event Visualization
+# Event Visualization
 
 Two-Dimensional Detector Event Display
 
@@ -34,9 +34,9 @@ Three-Dimensional Detector Event Display
 
 Momentum Reconstruction
 
-Physical Framework
+# Physical Framework
 
-Charged-Particle Motion
+# Charged-Particle Motion
 
 In a uniform magnetic field, a charged particle undergoes circular motion in the transverse plane.
 
@@ -55,7 +55,7 @@ where:
 
 The longitudinal component of the trajectory is determined by the particle pseudorapidity.
 
-Track Reconstruction
+# Track Reconstruction
 
 Detector measurements are fitted to circular trajectories using nonlinear least-squares optimization.
 
@@ -63,7 +63,7 @@ The reconstructed curvature provides an estimate of transverse momentum.
 
 The longitudinal displacement of detector measurements is used to estimate pseudorapidity.
 
-Performance Evaluation
+# Performance Evaluation
 
 Reconstructed particle properties are compared against their generated values.
 
@@ -74,7 +74,7 @@ Evaluation metrics include:
 * Charge identification accuracy.
 * Track fitting residuals.
 
-Technology Stack
+# Technology Stack
 
 Technology	Application
 Python	Core implementation
@@ -86,7 +86,7 @@ Plotly	Interactive 3D visualization
 Streamlit	Interactive application
 Pytest	Automated testing
 
-Installation
+# Installation
 
 Clone the repository:
 
@@ -114,7 +114,7 @@ Install dependencies:
 
 pip install -r requirements.txt
 
-Running the Application
+# Running the Application
 
 Launch the application:
 
@@ -126,13 +126,13 @@ Open that address in your browser.
 
 Configure the magnetic field, particle multiplicity and detector resolution to generate and investigate particle events.
 
-Testing
+# Testing
 
 Execute the automated test suite:
 
 pytest -v
 
-Scientific Assumptions and Limitations
+# Scientific Assumptions and Limitations
 
 This implementation is a simplified detector-level computational model.
 
@@ -146,7 +146,7 @@ Charged-particle trajectories are reconstructed using circular fitting in the tr
 
 The implementation does not reproduce the complete physics of an experimental detector, including realistic particle decays, electromagnetic showers, hadronic interactions, detector digitization or full detector reconstruction algorithms.
 
-Future Development
+# Future Development
 
 Potential extensions include:
 
@@ -159,12 +159,12 @@ Potential extensions include:
 * Particle identification algorithms.
 * Integration with established particle physics simulation frameworks.
 
-Author
+# Author
 
 Durodola Daniel
 
 Physics Undergraduate | Computational Physics | Scientific Computing
 
-License
+# License
 
 Distributed under the MIT License.
